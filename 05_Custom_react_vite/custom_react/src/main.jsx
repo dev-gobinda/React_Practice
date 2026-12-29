@@ -36,6 +36,17 @@ const reactElement = React.createElement(
   'Click me'
 );
 
+// const reactElement = React.createElement(
+//   'div',
+//   { id: 'box' },
+//   React.createElement('p', null, 'Click the link below:'),
+//   React.createElement(
+//     'a',
+//     { href: 'https://google.com', target: '_blank' },
+//     'Visit Google'
+//   )
+// );
+
 ReactDOM.createRoot(document.getElementById('root')).render(
   <>
     {/* // reactElement
